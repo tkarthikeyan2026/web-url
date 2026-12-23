@@ -1,0 +1,21 @@
+1. Backend setup
+cd /workspaces/web-url-clone-2/backend
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r requirements.txt
+
+2.Start it:
+cd /workspaces/web-url-clone-2/backend
+source .venv/bin/activate
+uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
+
+3.2. Frontend setup
+In a second terminal:
+cd /workspaces/web-url-clone-2/frontend
+npm install
+npm run dev -- --host 0.0.0.0
+
+
+
+
